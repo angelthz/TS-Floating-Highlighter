@@ -1,0 +1,22 @@
+{
+  "compilerOptions": {
+    "outDir": "test",
+    "target": "es2021",
+    "module": "commonjs",
+    "strict": true,
+    "esModuleInterop": true,
+    "skipLibCheck": true,
+    "forceConsistentCasingInFileNames": true
+  },
+  "include": [
+    "src/content/content-script.ts",
+    "src/popup/popup-script.ts",
+    "src/background/background-script.ts",
+    "**/*.ts"
+  ],
+  "types": [
+    "chrome"
+  ],
+  "$schema": "https://json.schemastore.org/tsconfig",
+  "display": "Recommended"
+}
