@@ -1,4 +1,4 @@
-#Floating Highlighter
+# Floating Highlighter
 
 Highlight text on every webpage.
 
